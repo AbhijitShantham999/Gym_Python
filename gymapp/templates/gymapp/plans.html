@@ -1,0 +1,75 @@
+{% extends 'gymapp/base.html' %} {% block content %}
+
+<div class="container py-5">
+  <h1 class="text-center fw-bold mb-5">💪 Membership Plans</h1>
+
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card border-0 shadow-lg text-center">
+        <div class="card-header bg-dark text-white">BASIC</div>
+
+        <div class="card-body">
+          <h1 class="display-4">₹999</h1>
+
+          <p>1 Month</p>
+
+          <ul class="list-group mb-4">
+            <li class="list-group-item">Gym Access</li>
+
+            <li class="list-group-item">Locker Facility</li>
+          </ul>
+
+          <button class="btn btn-dark">Choose Plan</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card border-0 shadow-lg text-center">
+        <div class="card-header bg-warning text-dark">MOST POPULAR</div>
+
+        <div class="card-body">
+          <h1 class="display-4">₹2499</h1>
+
+          <p>3 Months</p>
+
+          <ul class="list-group mb-4">
+            <li class="list-group-item">Gym Access</li>
+
+            <li class="list-group-item">Personal Trainer</li>
+
+            <li class="list-group-item">Diet Guidance</li>
+          </ul>
+
+          <button class="btn btn-warning">Choose Plan</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card border-0 shadow-lg text-center">
+        <div class="card-header bg-success text-white">PREMIUM</div>
+
+        <div class="card-body">
+          <h1 class="display-4">₹4999</h1>
+
+          <p>6 Months</p>
+
+          <ul class="list-group mb-4">
+            <li class="list-group-item">Unlimited Access</li>
+
+            <li class="list-group-item">Personal Trainer</li>
+
+            <li class="list-group-item">Diet Plan</li>
+
+            <li class="list-group-item">Supplements Advice</li>
+          </ul>
+
+          <button class="btn btn-success">Choose Plan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

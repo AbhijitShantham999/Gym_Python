@@ -1,0 +1,61 @@
+{% extends 'gymapp/base.html' %} {% block content %}
+
+<div class="container py-5">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h1 class="fw-bold">👥 Gym Members</h1>
+
+    <button class="btn btn-success">+ Add Member</button>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card border-0 shadow-lg">
+        <div class="card-body text-center">
+          <img
+            src="https://i.pravatar.cc/150?img=1"
+            class="rounded-circle mb-3"
+            width="100"
+          />
+
+          <h4>Rahul Sharma</h4>
+
+          <span class="badge bg-warning text-dark"> Gold Member </span>
+
+          <hr />
+
+          <p>📞 9876543210</p>
+
+          <p>📧 rahul@gmail.com</p>
+
+          <button class="btn btn-primary">View Profile</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card border-0 shadow-lg">
+        <div class="card-body text-center">
+          <img
+            src="https://i.pravatar.cc/150?img=5"
+            class="rounded-circle mb-3"
+            width="100"
+          />
+
+          <h4>Priya Reddy</h4>
+
+          <span class="badge bg-success"> Premium Member </span>
+
+          <hr />
+
+          <p>📞 9876543211</p>
+
+          <p>📧 priya@gmail.com</p>
+
+          <button class="btn btn-primary">View Profile</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,85 @@
+{% extends 'gymapp/base.html' %} {% block content %}
+
+<div class="container py-5">
+  <h1 class="fw-bold mb-4">💳 Payment Dashboard</h1>
+
+  <div class="row mb-5">
+    <div class="col-md-4">
+      <div class="card bg-success text-white shadow">
+        <div class="card-body">
+          <h5>Total Revenue</h5>
+
+          <h1>₹2,50,000</h1>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card bg-warning shadow">
+        <div class="card-body">
+          <h5>Pending Payments</h5>
+
+          <h1>12</h1>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card bg-primary text-white shadow">
+        <div class="card-body">
+          <h5>Active Members</h5>
+
+          <h1>150</h1>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card border-0 shadow">
+    <div class="card-header bg-dark text-white">Recent Transactions</div>
+
+    <div class="card-body">
+      <table class="table table-hover">
+        <thead>
+          <tr>
+            <th>Member</th>
+            <th>Plan</th>
+            <th>Amount</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Rahul Sharma</td>
+            <td>Gold</td>
+            <td>₹2499</td>
+            <td>
+              <span class="badge bg-success"> Paid </span>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Priya Reddy</td>
+            <td>Premium</td>
+            <td>₹4999</td>
+            <td>
+              <span class="badge bg-success"> Paid </span>
+            </td>
+          </tr>
+
+          <tr>
+            <td>Arjun</td>
+            <td>Basic</td>
+            <td>₹999</td>
+            <td>
+              <span class="badge bg-danger"> Pending </span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
